@@ -13,7 +13,7 @@
             // Object 2
             Student s2 = new Student();
             s2.rollNo = 2;
-            s2.name = "Bikash";
+            s2.name = "Bibek";
             s2.age = 21;
 
             // Display object 1
